@@ -1,0 +1,8 @@
+# Same rule as the root file, so the API also works if only /api is deployed.
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+RewriteCond %{HTTP:X-Token} ^(.+)$
+RewriteRule .* - [E=HTTP_X_TOKEN:%1]
