@@ -2,6 +2,11 @@
 
 **ADISE – Dept. of Information and Electronic Engineering, IHU**
 
+## Ομάδα Ανάπτυξης / Team Members
+* **Athanasios Tourlakopoulos** (ΑΜ: `2022237`) - GitHub: `thanostaf`
+* **Panagiotis Farmakis** (ΑΜ: `2021232`) — GitHub: `Farmakys`
+
+🔗 **Live Demo (users.iee.ihu.gr):** `https://users.iee.ihu.gr/~iee2022237/onitama/`
 ---
 
 # 🇬🇧 English
