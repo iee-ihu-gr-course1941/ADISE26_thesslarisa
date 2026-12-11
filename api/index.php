@@ -54,6 +54,9 @@ set_exception_handler(function (Throwable $e) {
 });
 
 $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+if ($method === 'POST' && !empty($_SERVER['HTTP_X_HTTP_METHOD_OVERRIDE'])) {
+    $method = strtoupper($_SERVER['HTTP_X_HTTP_METHOD_OVERRIDE']);
+}
 if ($method === 'OPTIONS') {
     header('Allow: GET, POST, PUT, OPTIONS');
     http_response_code(204);

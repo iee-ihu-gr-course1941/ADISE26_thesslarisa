@@ -18,11 +18,17 @@ $(function () {
 
   // ------------------------------------------------------------------ AJAX
   function call(method, path, body) {
+    const headers = S.token ? { 'X-Token': S.token } : {};
+    let httpMethod = method;
+    if (method === 'PUT' || method === 'DELETE') {
+      httpMethod = 'POST';
+      headers['X-HTTP-Method-Override'] = method;
+    }
     return $.ajax({
-      url: API + '/' + path, method: method, dataType: 'json', cache: false,
+      url: API + '/' + path, method: httpMethod, dataType: 'json', cache: false,
       contentType: 'application/json',
       data: body ? JSON.stringify(body) : undefined,
-      headers: S.token ? { 'X-Token': S.token } : {}
+      headers: headers
     });
   }
   function errText(xhr) {

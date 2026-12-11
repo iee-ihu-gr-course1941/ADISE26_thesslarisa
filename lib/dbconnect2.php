@@ -36,7 +36,7 @@ function db_connect(): mysqli
         // --- university server: Unix socket -----------------------------------
         $account = !empty($DB_UNI_ACCOUNT) ? $DB_UNI_ACCOUNT : get_current_user();
         $candidates = [
-            "/home/student/{$account}/mysql/run/mysql.sock",
+            "/home/student/iee/2022/{$account}/mysql/run/mysql.sock",
             "/home/staff/{$account}/mysql/run/mysql.sock",
         ];
         $socket = $candidates[0];

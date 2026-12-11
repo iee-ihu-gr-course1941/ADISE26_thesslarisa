@@ -6,7 +6,7 @@
 * **Athanasios Tourlakopoulos** (ΑΜ: `2022237`) - GitHub: `thanostaf`
 * **Panagiotis Farmakis** (ΑΜ: `2021232`) — GitHub: `Farmakys`
 
-🔗 **Live Demo (users.iee.ihu.gr):** `https://users.iee.ihu.gr/~iee2022237/onitama/`
+🔗 **Live Demo (users.iee.ihu.gr):** `https://users.iee.ihu.gr/~athatour1/onitama/`
 ---
 
 # 🇬🇧 English
